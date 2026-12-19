@@ -1,8 +1,8 @@
 name: Generate languages card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule: # GitHub Actions schedules run at a minimum 5-minute interval
+    - cron: "*/5 * * * *"
 
   workflow_dispatch:
 
