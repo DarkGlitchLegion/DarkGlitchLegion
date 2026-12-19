@@ -81,9 +81,35 @@
 ```
 
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+### GitHub at a glance
 
-###
+<div align="center">
+
+<a href="https://github.com/DarkGlitchLegion"><img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DarkGlitchLegion&theme=dracula" alt="GitHub contribution overview" /></a>
+
+<br />
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DarkGlitchLegion&theme=dracula" alt="Languages across public repositories" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DarkGlitchLegion&theme=dracula" alt="Most used languages in public commits" />
+
+<br />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=DarkGlitchLegion&theme=dracula&hide_border=true" alt="GitHub contribution streak" />
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/profile-3d-contrib/profile-season-animate.svg" />
+  <img width="100%" alt="3D contribution calendar" src="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/profile-3d-contrib/profile-season-animate.svg" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/output/github-snake.svg" />
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/DarkGlitchLegion/DarkGlitchLegion/output/github-snake.svg" />
+</picture>
+
+<sub>Contribution graphics are generated daily by GitHub Actions. Language and streak cards use public GitHub activity.</sub>
+
+</div>
