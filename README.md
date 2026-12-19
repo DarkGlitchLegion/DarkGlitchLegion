@@ -13,6 +13,16 @@ I build Android applications and backend services, with a focus on secure softwa
 | Systems | Linux, networking, automation |
 | Security | Secure software engineering, authorized security research |
 
+## Security & CTFs
+
+I've been interested in hacking since high school. To me, a hacker is a curious problem-solver who learns how systems work, finds ways to improve them, and respects the boundaries of authorization. I channel that interest into security learning and CTF challenges, with an emphasis on responsible, legal practice.
+
+<p align="center">
+  <a href="https://echoctf.red/profile/6980104">
+    <img src="https://echoctf.red/profile/6980104/badge" alt="EchoCTF profile badge" />
+  </a>
+</p>
+
 ## Engineering Approach
 
 I value clear problem-solving, maintainable systems, and security-conscious implementation. My approach is simple: think critically, build carefully, and keep learning.
