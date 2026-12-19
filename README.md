@@ -2,6 +2,8 @@
 
 **Android Developer | Backend Engineer | Security Researcher**
 
+[Portfolio](https://eltonjustaga.vercel.app) — Explore my projects, security research, technical skills, experience, and certifications.
+
 I build Android applications and backend services, with a focus on secure software, practical system design, and reliable APIs. My interests include Linux, networking, and authorized security research.
 
 ## Technical Focus
